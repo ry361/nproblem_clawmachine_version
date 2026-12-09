@@ -1,26 +1,41 @@
 {
-    "qb": {
-        "storageunit": {
-            "version": "1.0.0",
-            "releaseDate": "2026-11-19",
-            "critical": false,
-            "changelog": []
-        }
-    },
-    "qbox": {
-        "storageunit": {
-            "version": "1.0.0",
-            "releaseDate": "2026-11-19",
-            "critical": false,
-            "changelog": []
-        }
-    },
-    "esx": {
-        "storageunit": {
-            "version": "1.0.0",
-            "releaseDate": "2026-11-19",
-            "critical": false,
-            "changelog": []
-        }
+  "qb": {
+    "clawmachine": {
+      "version": "1.0.0",
+      "releaseDate": "2026-11-19",
+      "critical": false,
+      "download": "https://portal.cfx.re/assets/granted-assets",
+      "changelog": [
+        { "text": "Initial release." }
+      ],
+      "missingFeatures": [],
+      "removed": []
     }
+  },
+  "qbox": {
+    "clawmachine": {
+      "version": "1.0.0",
+      "releaseDate": "2026-11-19",
+      "critical": false,
+      "download": "https://portal.cfx.re/assets/granted-assets",
+      "changelog": [
+        { "text": "Initial release." }
+      ],
+      "missingFeatures": [],
+      "removed": []
+    }
+  },
+  "esx": {
+    "clawmachine": {
+      "version": "1.0.0",
+      "releaseDate": "2026-11-19",
+      "critical": false,
+      "download": "https://portal.cfx.re/assets/granted-assets",
+      "changelog": [
+        { "text": "Initial release." }
+      ],
+      "missingFeatures": [],
+      "removed": []
+    }
+  }
 }
