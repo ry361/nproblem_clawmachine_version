@@ -6,9 +6,7 @@
       "critical": false,
       "download": "https://portal.cfx.re/assets/granted-assets",
       "changelog": [
-        { "text": "You can now add your own plush models from the config (guide in install/README.md)." },
-        { "text": "Fixed plushes sometimes staying in a machine after the player disconnected mid-round." },
-        { "text": "Your current config keeps working, no setup needed." }
+        { "text": "Added custom plushes: you can now add your own plush models to the machines. Stream your models from your own resource, add a line for each one to NMConfig.Plushes in lib/shared.lua and they show up in the owner menu's plush shop. The full guide is in install/README.md." }
       ],
       "missingFeatures": [],
       "removed": []
@@ -21,9 +19,7 @@
       "critical": false,
       "download": "https://portal.cfx.re/assets/granted-assets",
       "changelog": [
-        { "text": "You can now add your own plush models from the config (guide in install/README.md)." },
-        { "text": "Fixed plushes sometimes staying in a machine after the player disconnected mid-round." },
-        { "text": "Your current config keeps working, no setup needed." }
+        { "text": "Added custom plushes: you can now add your own plush models to the machines. Stream your models from your own resource, add a line for each one to NMConfig.Plushes in lib/shared.lua and they show up in the owner menu's plush shop. The full guide is in install/README.md." }
       ],
       "missingFeatures": [],
       "removed": []
@@ -36,9 +32,7 @@
       "critical": false,
       "download": "https://portal.cfx.re/assets/granted-assets",
       "changelog": [
-        { "text": "You can now add your own plush models from the config (guide in install/README.md)." },
-        { "text": "Fixed plushes sometimes staying in a machine after the player disconnected mid-round." },
-        { "text": "Your current config keeps working, no setup needed." }
+        { "text": "Added custom plushes: you can now add your own plush models to the machines. Stream your models from your own resource, add a line for each one to NMConfig.Plushes in lib/shared.lua and they show up in the owner menu's plush shop. The full guide is in install/README.md." }
       ],
       "missingFeatures": [],
       "removed": []
