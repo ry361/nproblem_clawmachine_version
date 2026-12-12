@@ -6,7 +6,9 @@
       "critical": false,
       "download": "https://portal.cfx.re/assets/granted-assets",
       "changelog": [
-        { "text": "You can now add your own plushes." }
+        { "text": "You can now add your own plush models from the config (guide in install/README.md)." },
+        { "text": "Fixed plushes sometimes staying in a machine after the player disconnected mid-round." },
+        { "text": "Your current config keeps working, no setup needed." }
       ],
       "missingFeatures": [],
       "removed": []
@@ -19,7 +21,9 @@
       "critical": false,
       "download": "https://portal.cfx.re/assets/granted-assets",
       "changelog": [
-        { "text": "You can now add your own plushes." }
+        { "text": "You can now add your own plush models from the config (guide in install/README.md)." },
+        { "text": "Fixed plushes sometimes staying in a machine after the player disconnected mid-round." },
+        { "text": "Your current config keeps working, no setup needed." }
       ],
       "missingFeatures": [],
       "removed": []
@@ -32,7 +36,9 @@
       "critical": false,
       "download": "https://portal.cfx.re/assets/granted-assets",
       "changelog": [
-        { "text": "You can now add your own plushes." }
+        { "text": "You can now add your own plush models from the config (guide in install/README.md)." },
+        { "text": "Fixed plushes sometimes staying in a machine after the player disconnected mid-round." },
+        { "text": "Your current config keeps working, no setup needed." }
       ],
       "missingFeatures": [],
       "removed": []
