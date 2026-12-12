@@ -6,16 +6,9 @@
       "critical": false,
       "download": "https://portal.cfx.re/assets/granted-assets",
       "changelog": [
-        { "text": "Add your own plush models: the plush list is now in lib/shared.lua (NMConfig.Plushes). Guide: install/README.md, section 5." },
-        { "text": "Custom plushes can have their own item name and image; their size is measured from the model." },
-        { "text": "Plushes removed from the list are taken out of the machines and refunded into each machine's coin box." },
-        { "text": "Fixed: plushes could be left in a machine when the player disconnected mid-round." },
-        { "text": "An older lib/shared.lua without NMConfig.Plushes keeps working with the 15 built-in plushes." }
+        { "text": "You can now add your own plushes." }
       ],
-      "missingFeatures": [
-        "Adding your own plush models",
-        "Fix for plushes left in a machine after a disconnect"
-      ],
+      "missingFeatures": [],
       "removed": []
     }
   },
@@ -26,16 +19,9 @@
       "critical": false,
       "download": "https://portal.cfx.re/assets/granted-assets",
       "changelog": [
-        { "text": "Add your own plush models: the plush list is now in lib/shared.lua (NMConfig.Plushes). Guide: install/README.md, section 5." },
-        { "text": "Custom plushes can have their own item name and image; their size is measured from the model." },
-        { "text": "Plushes removed from the list are taken out of the machines and refunded into each machine's coin box." },
-        { "text": "Fixed: plushes could be left in a machine when the player disconnected mid-round." },
-        { "text": "An older lib/shared.lua without NMConfig.Plushes keeps working with the 15 built-in plushes." }
+        { "text": "You can now add your own plushes." }
       ],
-      "missingFeatures": [
-        "Adding your own plush models",
-        "Fix for plushes left in a machine after a disconnect"
-      ],
+      "missingFeatures": [],
       "removed": []
     }
   },
@@ -46,16 +32,9 @@
       "critical": false,
       "download": "https://portal.cfx.re/assets/granted-assets",
       "changelog": [
-        { "text": "Add your own plush models: the plush list is now in lib/shared.lua (NMConfig.Plushes). Guide: install/README.md, section 5." },
-        { "text": "Custom plushes can have their own item name and image; their size is measured from the model." },
-        { "text": "Plushes removed from the list are taken out of the machines and refunded into each machine's coin box." },
-        { "text": "Fixed: plushes could be left in a machine when the player disconnected mid-round." },
-        { "text": "An older lib/shared.lua without NMConfig.Plushes keeps working with the 15 built-in plushes." }
+        { "text": "You can now add your own plushes." }
       ],
-      "missingFeatures": [
-        "Adding your own plush models",
-        "Fix for plushes left in a machine after a disconnect"
-      ],
+      "missingFeatures": [],
       "removed": []
     }
   }
